@@ -1,0 +1,8 @@
+{
+  "name": "One-Week Meal Plan Maker",
+  "description": "Customize week start, meal slots, grocery list & print themes in a 100% vector printable weekly meal planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
